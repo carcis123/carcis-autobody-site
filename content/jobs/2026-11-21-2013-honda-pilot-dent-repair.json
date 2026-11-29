@@ -1,0 +1,95 @@
+{
+  "_generated": {
+    "by": "tools/sync-form.js",
+    "model": "gemini-3.6-flash",
+    "importedAt": "2026-11-29T09:56:23.905Z",
+    "formTimestamp": "11/25/2026 11:00:35",
+    "formRow": 8,
+    "submittedOn": "2026-11-25",
+    "shopNotes": "Repaired and painted all four door moldings as well as replaced the driver side fender.",
+    "corrections": [
+      "model: Piolt -> Pilot"
+    ],
+    "correctionsRejected": [],
+    "redactions": [
+      {
+        "photo": 5,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 6,
+        "label": "license plate",
+        "stage": "draft"
+      }
+    ],
+    "privacyChecks": 1,
+    "privacyVerifiedClean": true,
+    "privacyIssues": [],
+    "uncertain": [],
+    "skippedPhotos": [],
+    "review": "Personal information in the photos and notes was redacted automatically; look at every photo anyway. The vehicle fields are the shop's answers with typos fixed (see corrections), and the service and date are as submitted. The title, summary, story and alt text are a Gemini draft. Check every claim, fix the voice, then set \"draft\" to false to publish."
+  },
+  "slug": "2013-honda-pilot-dent-repair",
+  "date": "2026-11-21",
+  "title": "2013 Honda Pilot Fender Replacement and Door Molding Repair",
+  "summary": "Carcis Autobody Repair replaced the driver-side fender and repaired all four door moldings on a maroon 2013 Honda Pilot.",
+  "service": "dent",
+  "vehicle": {
+    "year": "2013",
+    "make": "Honda",
+    "model": "Pilot",
+    "color": "Maroon"
+  },
+  "insurance": true,
+  "draft": true,
+  "story": [
+    "This 2013 Honda Pilot required fender replacement and bodywork along the side panels. The driver-side front fender was replaced with a new panel to restore proper structural fit and alignment with the hood and door.",
+    "In addition to the fender replacement, all four door moldings had surface damage that required repair. Technicians sanded down the damaged areas on the moldings, applied primer, and prepped the surface for paint.",
+    "After prep work, the shop color-matched the factory maroon paint and applied basecoat and clearcoat. The refinished panels and new fender were blended cleanly into the surrounding bodywork for a uniform finish."
+  ],
+  "photos": [
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/before-1.webp",
+      "alt": "Front driver side view of a maroon Honda Pilot with a primed replacement fender during repair prep.",
+      "width": 900,
+      "height": 1200,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/before-2.webp",
+      "alt": "Side view of a maroon Honda Pilot showing sanded repair areas on the driver-side door moldings.",
+      "width": 1200,
+      "height": 900,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/before-3.webp",
+      "alt": "Close-up along the side of a maroon Honda Pilot showing body primer on the door molding trim.",
+      "width": 900,
+      "height": 1200,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/before-4.webp",
+      "alt": "Driver-side fender and hood area of a Honda Pilot prepped for paint work.",
+      "width": 900,
+      "height": 1200,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/after-1.webp",
+      "alt": "Front view of the completed maroon 2013 Honda Pilot parked outside.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2013-honda-pilot-dent-repair/after-2.webp",
+      "alt": "Front driver-side view of the completed maroon 2013 Honda Pilot after paint and body repairs.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    }
+  ]
+}

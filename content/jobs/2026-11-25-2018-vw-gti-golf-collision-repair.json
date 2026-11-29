@@ -1,0 +1,108 @@
+{
+  "_generated": {
+    "by": "tools/sync-form.js",
+    "model": "gemini-3.6-flash",
+    "importedAt": "2026-11-29T09:56:51.016Z",
+    "formTimestamp": "11/25/2026 17:10:56",
+    "formRow": 9,
+    "submittedOn": "2026-11-25",
+    "shopNotes": "Hit and run.",
+    "corrections": [
+      "color: Metallic Dark Grey -> Metallic Dark Gray"
+    ],
+    "correctionsRejected": [
+      "make: kept \"VW\", the model suggested \"Volkswagen\"",
+      "model: kept \"GTI Golf\", the model suggested \"Golf GTI\""
+    ],
+    "redactions": [
+      {
+        "photo": 4,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 5,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 6,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 6,
+        "label": "license plate",
+        "stage": "draft"
+      }
+    ],
+    "privacyChecks": 1,
+    "privacyVerifiedClean": true,
+    "privacyIssues": [],
+    "uncertain": [],
+    "skippedPhotos": [],
+    "review": "Personal information in the photos and notes was redacted automatically; look at every photo anyway. The vehicle fields are the shop's answers with typos fixed (see corrections), and the service and date are as submitted. The title, summary, story and alt text are a Gemini draft. Check every claim, fix the voice, then set \"draft\" to false to publish."
+  },
+  "slug": "2018-vw-gti-golf-collision-repair",
+  "date": "2026-11-25",
+  "title": "2018 Volkswagen Golf GTI Collision Repair",
+  "summary": "Carcis Autobody Repair restored a 2018 Volkswagen Golf GTI in Metallic Dark Gray after front-end hit-and-run damage.",
+  "service": "collision",
+  "vehicle": {
+    "year": "2018",
+    "make": "VW",
+    "model": "GTI Golf",
+    "color": "Metallic Dark Gray"
+  },
+  "insurance": true,
+  "draft": true,
+  "story": [
+    "A 2018 Volkswagen Golf GTI arrived at the shop following a hit-and-run incident. Inspection and body markings identified damage along the front right side, requiring work across the fender, front bumper cover, headlight area, and side mirror assembly.",
+    "The repair process required removing and replacing the damaged front fender panel to restore proper body lines against the hood and front door. Technicians performed remove-and-install (R&I) procedures on the right headlight assembly and front bumper trim to verify mounting points and align the front fascia components correctly.",
+    "Once the sheet metal and composite panels were aligned, the body was prepped, refinished, and color-matched in Metallic Dark Gray. Reassembly restored original gaps, lighting alignment, and side mirror functionality."
+  ],
+  "photos": [
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/before-1.webp",
+      "alt": "Front passenger side view of a dark gray 2018 Volkswagen Golf GTI with body shop inspection markings on the fender, hood, and mirror.",
+      "width": 1200,
+      "height": 900,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/before-2.webp",
+      "alt": "Side profile view of the damaged front right fender and door area marked for repair and replacement.",
+      "width": 1200,
+      "height": 900,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/before-3.webp",
+      "alt": "Close-up of the damaged right headlight and front fender panel with grease-pencil repair instructions.",
+      "width": 1200,
+      "height": 900,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/after-1.webp",
+      "alt": "Front three-quarter view of the repaired dark gray Volkswagen Golf GTI parked outside after completion.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/after-2.webp",
+      "alt": "High-angle front view showing restored front bumper, fender, and hood alignment on the Volkswagen Golf GTI.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2018-vw-gti-golf-collision-repair/after-3.webp",
+      "alt": "Direct front view of the finished Volkswagen Golf GTI showing complete repair of the passenger side front panel and bumper.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    }
+  ]
+}
