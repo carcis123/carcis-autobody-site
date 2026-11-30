@@ -1,0 +1,122 @@
+{
+  "_generated": {
+    "by": "tools/sync-form.js",
+    "model": "gemini-3.6-flash",
+    "importedAt": "2026-11-30T11:14:14.896Z",
+    "formTimestamp": "11/27/2026 11:43:57",
+    "formRow": 10,
+    "submittedOn": "2026-11-27",
+    "shopNotes": "Passenger side repair and quarter panel replacement .",
+    "corrections": [],
+    "correctionsRejected": [],
+    "redactions": [
+      {
+        "photo": 1,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 4,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 6,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 7,
+        "label": "license plate",
+        "stage": "draft"
+      },
+      {
+        "photo": 8,
+        "label": "license plate",
+        "stage": "draft"
+      }
+    ],
+    "privacyChecks": 1,
+    "privacyVerifiedClean": true,
+    "privacyIssues": [],
+    "uncertain": [],
+    "skippedPhotos": [],
+    "review": "Personal information in the photos and notes was redacted automatically; look at every photo anyway. The vehicle fields are the shop's answers with typos fixed (see corrections), and the service and date are as submitted. The title, summary, story and alt text are a Gemini draft. Check every claim, fix the voice, then set \"draft\" to false to publish."
+  },
+  "slug": "2025-kia-niro-collision-repair",
+  "date": "2026-11-25",
+  "title": "2025 Kia Niro Passenger Side Collision Repair",
+  "summary": "Carcis Autobody Repair restored a green 2025 Kia Niro after passenger side collision damage and quarter panel replacement.",
+  "service": "collision",
+  "vehicle": {
+    "year": "2025",
+    "make": "Kia",
+    "model": "Niro",
+    "color": "Green"
+  },
+  "insurance": true,
+  "draft": true,
+  "story": [
+    "This green 2025 Kia Niro arrived at Carcis Autobody Repair following a collision that caused heavy damage along the passenger side. The impact severely dented and tore open the door panels, while also causing structural damage to the rear quarter panel area.",
+    "Repairing side impact damage requires careful disassembly and sectioning. The shop replaced the damaged quarter panel and addressed the right side doors, restoring proper alignment and seam gaps across the unibody structure. Technicians then prepped the replacement panels for paint matching.",
+    "After refinishing the bodywork with factory-spec green paint and clear coat, the vehicle was reassembled with restored body lines and exterior trim. The completed repair ensures structural integrity and a uniform finish across the entire right side."
+  ],
+  "photos": [
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/before-1.webp",
+      "alt": "Rear quarter panel and passenger door collision damage on a green 2025 Kia Niro.",
+      "width": 900,
+      "height": 1200,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/before-2.webp",
+      "alt": "Close-up view of torn metal and severe denting on the right side doors of a 2025 Kia Niro.",
+      "width": 900,
+      "height": 1200,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/before-3.webp",
+      "alt": "Rear right view of a green 2025 Kia Niro showing collision damage along the passenger side.",
+      "width": 1200,
+      "height": 900,
+      "role": "before"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/after-1.webp",
+      "alt": "Rear right perspective of the green 2025 Kia Niro with full quarter panel repair completed.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/after-2.webp",
+      "alt": "Side profile of the green 2025 Kia Niro after passenger side doors and panel repair.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/after-3.webp",
+      "alt": "Front corner view of the repaired green 2025 Kia Niro parked outside the shop.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/after-4.webp",
+      "alt": "Wider front right view of the green 2025 Kia Niro showing clean finish after body repairs.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    },
+    {
+      "file": "/assets/work/2025-kia-niro-collision-repair/after-5.webp",
+      "alt": "Close-up of the front grille and front passenger side of the restored green 2025 Kia Niro.",
+      "width": 1200,
+      "height": 900,
+      "role": "after"
+    }
+  ]
+}
