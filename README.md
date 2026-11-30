@@ -147,6 +147,7 @@ string switches that service off. To turn one on, paste the ID in, run
 | --- | --- | --- |
 | `adsBooking` | Book appointment conversion | Google Ads > Goals > Conversions > the action > Tag setup, the `send_to` value |
 | `adsCall` | Website phone number clicks conversion | Same place, for that action |
+| `adsWebCall` | Calls from website visits conversion (forwarding number) | Same place; the ID inside `gtag('config', ...)` |
 | `ga4` | GA4 measurement ID, `G-...`. **Leave empty**: see below | Analytics > Admin > Data streams > the web stream |
 | `clarity` | Clarity project ID | Clarity > the project > Settings > Overview |
 

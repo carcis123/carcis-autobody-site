@@ -78,6 +78,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     // Conversion labels (send_to values) from Google Ads > Goals > Conversions.
     adsBooking: 'AW-18363583498/8cLACP2cjOUcEIqYuLRE',   // Book appointment
     adsCall: 'AW-18363583498/0JXbCMeOi_scEIqYuLRE',      // Website phone number clicks
+    adsWebCall: 'AW-18363583498/wkS_CMjY0cIdEIqYuLRE',   // Real calls from the website, 60s+
+    // Must match the number exactly as the pages print it.
+    adsWebCallNumber: '(360) 381-5219',
     // Leave ga4 empty. GA4 property G-WC1N8XG1KK is already a linked
     // destination of the Ads Google tag, so gtag.js loads it and every
     // gtag('event') reaches it. Configuring it here too would double count.
@@ -99,6 +102,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       document.head.appendChild(gtagScript);
       gtag('js', new Date());
       if (t.ads) gtag('config', t.ads);
+      // Swaps the shop number for a Google forwarding number, for visitors who
+      // came from an ad, so answered calls can be counted.
+      if (t.adsWebCall) gtag('config', t.adsWebCall, { phone_conversion_number: t.adsWebCallNumber });
       if (t.ga4) gtag('config', t.ga4);
 
       if (t.clarity) {
