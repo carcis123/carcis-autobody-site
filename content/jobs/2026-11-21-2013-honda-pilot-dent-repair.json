@@ -42,11 +42,11 @@
     "color": "Maroon"
   },
   "insurance": true,
-  "draft": true,
+  "draft": false,
   "story": [
-    "A 2013 Honda Pilot arrived at Carcis Autobody Repair needing front-end panel work and side trim restoration. The impact damaged the front driver-side fender beyond simple repair, requiring a complete panel replacement.",
-    "The side door moldings across all four doors had deep surface scratches and paint scraping down to the substrate. Technicians removed the damaged driver-side fender and prepped the underlying structure. The replacement fender was test-fitted to ensure proper alignment and door gaps before refinishing.",
-    "Simultaneously, the four door moldings were sanded smooth, prepped, and primed. After precision color matching the factory maroon paint, the shop sprayed and clear-coated the replacement fender alongside the restored moldings."
+    "This maroon 2013 Honda Pilot came in with a damaged driver-side fender and scraped-up door moldings.",
+    "We replaced the driver-side fender, then repaired and painted all four door moldings. In the before photos you can see the white scrapes running along the trim on the doors.",
+    "The after photos show the Pilot back together outside the shop. This one was an insurance claim."
   ],
   "photos": [
     {
@@ -58,21 +58,21 @@
     },
     {
       "file": "/assets/work/2013-honda-pilot-dent-repair/before-2.webp",
-      "alt": "Side profile of a maroon Honda Pilot showing prepped body moldings along the driver-side doors.",
+      "alt": "Driver-side doors of a maroon Honda Pilot with scraped trim moldings.",
       "width": 1200,
       "height": 900,
       "role": "before"
     },
     {
       "file": "/assets/work/2013-honda-pilot-dent-repair/before-3.webp",
-      "alt": "Close-up view of the driver-side doors with sanded trim moldings prepared for refinishing.",
+      "alt": "Close-up of scraped door moldings on a maroon Honda Pilot before repair.",
       "width": 900,
       "height": 1200,
       "role": "before"
     },
     {
       "file": "/assets/work/2013-honda-pilot-dent-repair/before-4.webp",
-      "alt": "Front-left quarter view of a maroon Honda Pilot showing scratches on the driver-side fender prior to replacement.",
+      "alt": "Front fender of a maroon Honda Pilot with the hood open, before the repair was finished.",
       "width": 900,
       "height": 1200,
       "role": "before"

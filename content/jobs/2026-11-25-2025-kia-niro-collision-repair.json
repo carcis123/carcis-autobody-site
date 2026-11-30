@@ -55,11 +55,11 @@
     "color": "Green"
   },
   "insurance": true,
-  "draft": true,
+  "draft": false,
   "story": [
-    "This green 2025 Kia Niro arrived at Carcis Autobody Repair following a collision that caused heavy damage along the passenger side. The impact severely dented and tore open the door panels, while also causing structural damage to the rear quarter panel area.",
-    "Repairing side impact damage requires careful disassembly and sectioning. The shop replaced the damaged quarter panel and addressed the right side doors, restoring proper alignment and seam gaps across the unibody structure. Technicians then prepped the replacement panels for paint matching.",
-    "After refinishing the bodywork with factory-spec green paint and clear coat, the vehicle was reassembled with restored body lines and exterior trim. The completed repair ensures structural integrity and a uniform finish across the entire right side."
+    "This green 2025 Kia Niro came in with heavy damage down the passenger side. The rear door was badly dented and torn open.",
+    "We handled the passenger side repair and replaced the quarter panel. The before photos show just how deep the damage went through the door.",
+    "In the after photos the doors and rear quarter are back in shape and the Niro is parked out front of the shop. This one was an insurance claim."
   ],
   "photos": [
     {
